@@ -29,6 +29,7 @@ In this phase, one Mac runs both the web server software and the web browser cli
    python3 -m http.server 8000
    ```
    *By default, this binds to `0.0.0.0:8000`, listening on both the loopback interface and the active network adapter.*
+<img width="1696" height="916" alt="image" src="https://github.com/user-attachments/assets/4cc73494-fb0c-4bd3-bb9e-8b9366b04102" />
 
 2. **Access the Server Locally (Client Role):**
    Open a web browser on the same Mac and navigate to:
