@@ -37,7 +37,7 @@ In this phase, one Mac runs both the web server software and the web browser cli
    http://localhost:8000
    ```
    *(Alternatively, use `http://127.0.0.1:8000`)*
-<img width="1198" height="689" alt="image" src="https://github.com/user-attachments/assets/78809c95-5cb2-4bff-af48-c8161746cd92" />
+<img width="1198" height="689" alt="image" src="https://github.com/user-attachments/assets/da77d5ee-a368-4370-8a8a-3c0ff88d7e1b" />
 
 3. **Inspect Active Sockets & Ports:**
    Open a second Terminal tab (`Cmd + T`) and inspect the processes bound to port `8000`:
