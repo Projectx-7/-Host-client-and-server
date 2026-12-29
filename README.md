@@ -37,6 +37,7 @@ In this phase, one Mac runs both the web server software and the web browser cli
    http://localhost:8000
    ```
    *(Alternatively, use `http://127.0.0.1:8000`)*
+<img width="1198" height="689" alt="image" src="https://github.com/user-attachments/assets/78809c95-5cb2-4bff-af48-c8161746cd92" />
 
 3. **Inspect Active Sockets & Ports:**
    Open a second Terminal tab (`Cmd + T`) and inspect the processes bound to port `8000`:
@@ -46,6 +47,7 @@ In this phase, one Mac runs both the web server software and the web browser cli
    **Expected Output:**
    * `Python` in a `LISTEN` state (`*:8000`).
    * Browser connections originating from an ephemeral high port (e.g., `52418`) connecting to `:8000` (`ESTABLISHED` during transfer, followed by `TIME_WAIT`).
+<img width="1748" height="282" alt="image" src="https://github.com/user-attachments/assets/c21cf975-62e5-41d0-a587-addcbe028819" />
 
 ---
 
@@ -73,6 +75,7 @@ In this phase, one Mac runs both the web server software and the web browser cli
 
 4. **Verify Server Access Logs:**
    Check the first Terminal window to confirm the incoming `GET / HTTP/1.1` request logged from the second device's LAN IP address.
+<img width="1694" height="908" alt="image" src="https://github.com/user-attachments/assets/b457e689-fb8a-48f0-9d55-70fe14384530" />
 
 ---
 
